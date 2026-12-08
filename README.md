@@ -1,4 +1,8 @@
 # 🖥 Proxintosh
+<!-- ressl-badges -->
+![Shell](https://img.shields.io/badge/Shell-89E051)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
+
 MacOS Catalina `10.15.6 beta 2` on Proxmox VE 6.2 on AMD Threadripper 3970X system with on-board USB Controllers, Radeon VII, 2x NVMe drives passed through to MacOS.
 
 ## System Specs
